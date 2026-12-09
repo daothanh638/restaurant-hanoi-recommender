@@ -1,0 +1,2 @@
+# Chỉ dùng thư viện chuẩn của Python; cần cài Tkinter.
+
